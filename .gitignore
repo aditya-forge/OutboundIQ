@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# downloaded separately, see README
+bin/
+models/
+
+# output of local runs
+runs/

@@ -1,0 +1,10 @@
+[
+  {"text": "This looks useful. Can we talk on Tuesday?", "expected": "positive"},
+  {"text": "Sounds interesting, please send me more details.", "expected": "positive"},
+  {"text": "We already use another testing tool and have no budget this year.", "expected": "objection"},
+  {"text": "Not convinced. How is this different from normal unit tests?", "expected": "objection"},
+  {"text": "I am out of office until 5 January with limited access to email.", "expected": "out_of_office"},
+  {"text": "Automatic reply: I am on annual leave.", "expected": "out_of_office"},
+  {"text": "Please remove me from your list.", "expected": "unsubscribe"},
+  {"text": "Stop emailing me.", "expected": "unsubscribe"}
+]

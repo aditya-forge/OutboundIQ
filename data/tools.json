@@ -1,0 +1,6 @@
+{"tools": [
+  {"name": "research_company", "description": "Get public facts about a company from its domain.", "inputSchema": {"type": "object", "properties": {"domain": {"type": "string"}}, "required": ["domain"]}, "annotations": {"readOnlyHint": true}},
+  {"name": "find_contact", "description": "Get the contact's name, role, email and email status for a company domain.", "inputSchema": {"type": "object", "properties": {"domain": {"type": "string"}}, "required": ["domain"]}, "annotations": {"readOnlyHint": true}},
+  {"name": "check_suppression", "description": "Check whether an email address has opted out.", "inputSchema": {"type": "object", "properties": {"email": {"type": "string"}}, "required": ["email"]}, "annotations": {"readOnlyHint": true}},
+  {"name": "save_draft", "description": "Save an email draft to the human review queue. This does not send anything.", "inputSchema": {"type": "object", "properties": {"email": {"type": "string"}, "subject": {"type": "string"}, "body": {"type": "string"}}, "required": ["email", "subject", "body"]}, "annotations": {"readOnlyHint": false, "destructiveHint": false}}
+]}
