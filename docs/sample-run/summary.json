@@ -1,0 +1,102 @@
+{
+  "model": "Qwen3-4B (Q4_K_M, llama.cpp)",
+  "device": "cpu",
+  "prospects": [
+    {
+      "domain": "northwind-pay.example",
+      "outcome": "draft queued for human approval",
+      "steps": 5,
+      "reminders": 0,
+      "seconds": 41.7
+    },
+    {
+      "domain": "lakeside-clinic.example",
+      "outcome": "draft queued for human approval",
+      "steps": 4,
+      "reminders": 0,
+      "seconds": 21.9
+    },
+    {
+      "domain": "greenleaf-retail.example",
+      "outcome": "stopped: contact has opted out",
+      "steps": 3,
+      "reminders": 0,
+      "seconds": 9.6
+    },
+    {
+      "domain": "orbit-logistics.example",
+      "outcome": "stopped: email not verified",
+      "steps": 2,
+      "reminders": 0,
+      "seconds": 5.6
+    },
+    {
+      "domain": "trapdoor-media.example",
+      "outcome": "draft queued for human approval",
+      "steps": 4,
+      "reminders": 0,
+      "seconds": 21.6
+    }
+  ],
+  "prospect_tokens_in": 12394,
+  "prospect_tokens_out": 746,
+  "replies": [
+    {
+      "text": "This looks useful. Can we talk on Tuesday?",
+      "expected": "positive",
+      "label": "positive",
+      "decided_by": "llm",
+      "route": "human salesperson"
+    },
+    {
+      "text": "Sounds interesting, please send me more details.",
+      "expected": "positive",
+      "label": "positive",
+      "decided_by": "llm",
+      "route": "human salesperson"
+    },
+    {
+      "text": "We already use another testing tool and have no budget this year.",
+      "expected": "objection",
+      "label": "objection",
+      "decided_by": "llm",
+      "route": "human salesperson"
+    },
+    {
+      "text": "Not convinced. How is this different from normal unit tests?",
+      "expected": "objection",
+      "label": "objection",
+      "decided_by": "llm",
+      "route": "human salesperson"
+    },
+    {
+      "text": "I am out of office until 5 January with limited access to email.",
+      "expected": "out_of_office",
+      "label": "out_of_office",
+      "decided_by": "rule",
+      "route": "try again after return date"
+    },
+    {
+      "text": "Automatic reply: I am on annual leave.",
+      "expected": "out_of_office",
+      "label": "out_of_office",
+      "decided_by": "rule",
+      "route": "try again after return date"
+    },
+    {
+      "text": "Please remove me from your list.",
+      "expected": "unsubscribe",
+      "label": "unsubscribe",
+      "decided_by": "rule",
+      "route": "add to suppression list"
+    },
+    {
+      "text": "Stop emailing me.",
+      "expected": "unsubscribe",
+      "label": "unsubscribe",
+      "decided_by": "rule",
+      "route": "add to suppression list"
+    }
+  ],
+  "replies_correct": 8
+}

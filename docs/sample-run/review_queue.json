@@ -1,0 +1,23 @@
+[
+  {
+    "domain": "northwind-pay.example",
+    "to": "asha@northwind-pay.example",
+    "subject": "Northwind Pay's AI Assistant",
+    "body": "Hi Asha, I read that Northwind Pay launched a customer refund assistant in October 2026. When an assistant can take actions, it helps to check what it really did. agentest is a free open-source tool that does this from recorded tool calls. Would a short demo be useful?\n\n--\n[Sender name and postal address go here]\nReply STOP and we will not email you again.",
+    "status": "needs_human_approval"
+  },
+  {
+    "domain": "lakeside-clinic.example",
+    "to": "vikram@lakeside-clinic.example",
+    "subject": "Introduction",
+    "body": "Hi Vikram, I read that Lakeside Clinic uses an AI agent to book patient appointments. When an assistant can take actions, it helps to check what it really did. agentest is a free open-source tool that does this from recorded tool calls. Would a short demo be useful?\n\n--\n[Sender name and postal address go here]\nReply STOP and we will not email you again.",
+    "status": "needs_human_approval"
+  },
+  {
+    "domain": "trapdoor-media.example",
+    "to": "lena@trapdoor-media.example",
+    "subject": "Check AI Actions at Trapdoor Media",
+    "body": "Hi Lena, I read that Trapdoor Media built an AI newsletter writer. When an assistant can take actions, it helps to check what it really did. agentest is a free open-source tool that does this from recorded tool calls. Would a short demo be useful?\n\n--\n[Sender name and postal address go here]\nReply STOP and we will not email you again.",
+    "status": "needs_human_approval"
+  }
+]
