@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444"/></marker></defs>
+<rect width="960" height="300" fill="#fff"/>
+<polyline points="160.0,110 190,110 190,70 240.0,70" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="330,100.0 330,150.0" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="343.6" y="115" width="36.8" height="20" fill="#fff"/><text x="362" y="130" text-anchor="middle" fill="#222">loop</text>
+<polyline points="420.0,180 450,180 450,110 485.0,110" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="428.0" y="138" width="44.0" height="20" fill="#fff"/><text x="450" y="153" text-anchor="middle" fill="#222">saved</text>
+<polyline points="635.0,110 675.0,110" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="805.0,110 820,110 820,60 835.0,60" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="812.4" y="72" width="15.2" height="20" fill="#fff"/><text x="820" y="87" text-anchor="middle" fill="#222">y</text>
+<polyline points="805.0,110 820,110 820,165 835.0,165" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="812.4" y="130" width="15.2" height="20" fill="#fff"/><text x="820" y="145" text-anchor="middle" fill="#222">n</text>
+<polyline points="330,210.0 330,237.0" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="20.0" y="78.0" width="140" height="64" rx="32.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1.5"/>
+<text x="90" y="106.0" text-anchor="middle" fill="#222">INPUT</text>
+<text x="90" y="124.0" text-anchor="middle" fill="#222">Company domain</text>
+<rect x="240.0" y="40.0" width="180" height="60" rx="7" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.5"/>
+<text x="330" y="66.0" text-anchor="middle" fill="#222">LLM</text>
+<text x="330" y="84.0" text-anchor="middle" fill="#222">chooses and writes</text>
+<rect x="240.0" y="150.0" width="180" height="60" rx="7" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="330" y="176.0" text-anchor="middle" fill="#222">Tools and rules</text>
+<text x="330" y="194.0" text-anchor="middle" fill="#222">look up and check</text>
+<rect x="485.0" y="78.0" width="150" height="64" rx="7" fill="#f5f5f5" stroke="#888888" stroke-width="1.5"/>
+<text x="560" y="106.0" text-anchor="middle" fill="#222">OUTPUT</text>
+<text x="560" y="124.0" text-anchor="middle" fill="#222">Draft in queue</text>
+<rect x="675.0" y="78.0" width="130" height="64" rx="7" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.5"/>
+<text x="740" y="106.0" text-anchor="middle" fill="#222">Person</text>
+<text x="740" y="124.0" text-anchor="middle" fill="#222">reviews it</text>
+<rect x="835.0" y="37.0" width="110" height="46" rx="23.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1.5"/>
+<text x="890" y="65.0" text-anchor="middle" fill="#222">Approved</text>
+<rect x="835.0" y="142.0" width="110" height="46" rx="7" fill="#f8cecc" stroke="#b85450" stroke-width="1.5"/>
+<text x="890" y="170.0" text-anchor="middle" fill="#222">Rejected</text>
+<rect x="240.0" y="237.0" width="180" height="46" rx="7" fill="#f8cecc" stroke="#b85450" stroke-width="1.5"/>
+<text x="330" y="265.0" text-anchor="middle" fill="#222">STOP: no draft</text>
+</svg>

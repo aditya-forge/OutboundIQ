@@ -24,6 +24,8 @@ flowchart LR
 
 The model chooses the tools and writes the draft. Opt-outs, unverified emails, invented numbers and the step limit are handled by normal code. See [docs/design.md](docs/design.md) for the reasons.
 
+New to agents? [docs/how-it-works.md](docs/how-it-works.md) explains every concept from scratch, with workflow diagrams.
+
 It also sorts replies into positive, objection, out of office and unsubscribe. Unsubscribe is matched by a rule before the model is asked.
 
 ## Setup
@@ -150,7 +152,8 @@ src/outboundiq/
   config.py    paths and limits
 tests/         pytest suite
 data/          fictional prospects, replies and opt-out list
-docs/          design notes and sample run
+docs/          learning guide, design notes and sample run
+examples/      a tiny agent to learn from
 ```
 
 ## Limitations

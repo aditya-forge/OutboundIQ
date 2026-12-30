@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#444"/></marker></defs>
+<rect width="1000" height="400" fill="#fff"/>
+<polyline points="130,83.0 130,137.0" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="130,193.0 130,243.0" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="215.0,275 252,275 252,165 285.0,165" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="375,83.0 375,137.0" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="375,193.0 375,243.0" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="460.0,275 497,275 497,165 530.0,165" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="620,83.0 620,137.0" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="620,193.0 620,243.0" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="705.0,275 742,275 742,165 775.0,165" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="865,83.0 865,137.0" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="865,193.0 865,243.0" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="375,307.0 375,343.0" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="620,307.0 620,343.0" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="865,307.0 865,343.0" fill="none" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="45.0" y="27.0" width="170" height="56" rx="7" fill="#f5f5f5" stroke="#888888" stroke-width="1.5"/>
+<text x="130" y="51.0" text-anchor="middle" fill="#222">INPUT</text>
+<text x="130" y="69.0" text-anchor="middle" fill="#222">domain</text>
+<rect x="40.0" y="137.0" width="180" height="56" rx="7" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="130" y="170.0" text-anchor="middle" fill="#222">1. research_company</text>
+<rect x="45.0" y="243.0" width="170" height="64" rx="7" fill="#f5f5f5" stroke="#888888" stroke-width="1.5"/>
+<text x="130" y="271.0" text-anchor="middle" fill="#222">OUTPUT: company</text>
+<text x="130" y="289.0" text-anchor="middle" fill="#222">and facts</text>
+<rect x="290.0" y="27.0" width="170" height="56" rx="7" fill="#f5f5f5" stroke="#888888" stroke-width="1.5"/>
+<text x="375" y="51.0" text-anchor="middle" fill="#222">INPUT</text>
+<text x="375" y="69.0" text-anchor="middle" fill="#222">domain</text>
+<rect x="285.0" y="137.0" width="180" height="56" rx="7" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="375" y="170.0" text-anchor="middle" fill="#222">2. find_contact</text>
+<rect x="290.0" y="243.0" width="170" height="64" rx="7" fill="#f5f5f5" stroke="#888888" stroke-width="1.5"/>
+<text x="375" y="271.0" text-anchor="middle" fill="#222">OUTPUT: name, email,</text>
+<text x="375" y="289.0" text-anchor="middle" fill="#222">email status</text>
+<rect x="535.0" y="27.0" width="170" height="56" rx="7" fill="#f5f5f5" stroke="#888888" stroke-width="1.5"/>
+<text x="620" y="51.0" text-anchor="middle" fill="#222">INPUT</text>
+<text x="620" y="69.0" text-anchor="middle" fill="#222">email</text>
+<rect x="530.0" y="137.0" width="180" height="56" rx="7" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="620" y="170.0" text-anchor="middle" fill="#222">3. check_suppression</text>
+<rect x="535.0" y="243.0" width="170" height="64" rx="7" fill="#f5f5f5" stroke="#888888" stroke-width="1.5"/>
+<text x="620" y="271.0" text-anchor="middle" fill="#222">OUTPUT: opted_out:</text>
+<text x="620" y="289.0" text-anchor="middle" fill="#222">true or false</text>
+<rect x="780.0" y="27.0" width="170" height="56" rx="7" fill="#f5f5f5" stroke="#888888" stroke-width="1.5"/>
+<text x="865" y="51.0" text-anchor="middle" fill="#222">INPUT: email, subject,</text>
+<text x="865" y="69.0" text-anchor="middle" fill="#222">body</text>
+<rect x="775.0" y="137.0" width="180" height="56" rx="7" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+<text x="865" y="170.0" text-anchor="middle" fill="#222">4. save_draft</text>
+<rect x="780.0" y="243.0" width="170" height="64" rx="7" fill="#f5f5f5" stroke="#888888" stroke-width="1.5"/>
+<text x="865" y="271.0" text-anchor="middle" fill="#222">OUTPUT: saved, or a list</text>
+<text x="865" y="289.0" text-anchor="middle" fill="#222">of problems</text>
+<rect x="290.0" y="343.0" width="170" height="44" rx="7" fill="#f8cecc" stroke="#b85450" stroke-width="1.5"/>
+<text x="375" y="370.0" text-anchor="middle" fill="#222">STOP if unverified</text>
+<rect x="535.0" y="343.0" width="170" height="44" rx="7" fill="#f8cecc" stroke="#b85450" stroke-width="1.5"/>
+<text x="620" y="370.0" text-anchor="middle" fill="#222">STOP if opted out</text>
+<rect x="780.0" y="343.0" width="170" height="44" rx="7" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.5"/>
+<text x="865" y="370.0" text-anchor="middle" fill="#222">Waits for a person</text>
+</svg>
