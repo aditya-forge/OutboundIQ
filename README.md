@@ -48,20 +48,63 @@ In Windows PowerShell, type `curl.exe` instead of `curl`.
 
 Then unzip a llama.cpp release into `bin/llama`, or put `llama-server` on your PATH.
 
-## Usage
+## Running the agent
+
+Do the setup above first, then run these from the project folder with the virtual environment active.
+
+**1. Process the sample prospects and replies**
 
 ```bash
-outboundiq run       # process the sample prospects and replies
-outboundiq review    # approve or reject each draft
+outboundiq run
 ```
 
-Results are saved in `runs/`.
+This takes about 2 minutes on a laptop CPU. Nothing is printed while the model loads. Then you should see something like:
+
+```
+northwind-pay.example         5 steps   41.7s  draft queued for human approval
+greenleaf-retail.example      3 steps    9.6s  stopped: contact has opted out
+...
+replies correct: 8/8
+```
+
+**2. Review the drafts**
+
+```bash
+outboundiq review
+```
+
+Type `y` to approve, `n` to reject, or press Enter to decide later. Approving only records the decision. No email is sent.
+
+**3. Check the results**
+
+| File | Contents |
+|---|---|
+| `runs/review_queue.json` | drafts and your decisions |
+| `runs/summary.json` | result, steps and time for each prospect |
+| `runs/trace.jsonl` | every tool call the agent made |
+
+Each run replaces the files from the last one.
+
+To run on Windows without activating the environment, use `.venv\Scripts\outboundiq run`.
+
+### Settings
+
+These environment variables are optional.
 
 | Variable | Default |
 |---|---|
 | `OUTBOUNDIQ_MODEL` | `models/Qwen3-4B-Q4_K_M.gguf` |
 | `OUTBOUNDIQ_LLAMA_SERVER` | found in `bin/llama` or on PATH |
 | `OUTBOUNDIQ_PORT` | `8137` |
+
+## Troubleshooting
+
+| Problem | Fix |
+|---|---|
+| `llama-server not found` | Unzip llama.cpp into `bin/llama` or set `OUTBOUNDIQ_LLAMA_SERVER` |
+| `Model not found` | Check that the `.gguf` file is in `models/` |
+| `llama-server stopped` | Another copy may be using the port. Close it or set `OUTBOUNDIQ_PORT` |
+| `No drafts yet` | Use `outboundiq run` before `outboundiq review` |
 
 ## Sample run
 
