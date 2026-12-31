@@ -162,3 +162,7 @@ examples/      a tiny agent to learn from
 - Unsubscribe replies are labelled but not yet added to the suppression list automatically.
 - The email footer needs a real sender name and postal address.
 - Only tested end to end on Windows. The tests also run on Linux.
+
+## License
+
+[MIT](LICENSE)

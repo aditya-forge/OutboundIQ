@@ -7,6 +7,8 @@ name = "outboundiq"
 version = "0.1.0"
 description = "LangGraph agent that checks sales prospects and drafts outreach emails for human approval"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = [
     "langgraph>=1.2,<2",
